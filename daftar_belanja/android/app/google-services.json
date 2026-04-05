@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "971429728789",
+    "project_id": "daftar-belanja-putri",
+    "storage_bucket": "daftar-belanja-putri.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971429728789:android:0d2f8954e3389f94c6b41c",
+        "android_client_info": {
+          "package_name": "com.example.daftar_belanja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsDa0ivhKAHVWXxiQTxN3fBSiWuD86n10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
