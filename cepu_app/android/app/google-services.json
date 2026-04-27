@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "629609433313",
+    "project_id": "cepu-app-putri",
+    "storage_bucket": "cepu-app-putri.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629609433313:android:675c845d143e1bb6bf8fa0",
+        "android_client_info": {
+          "package_name": "com.example.cepu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEOj1bhjgQKNOBL-NKT75OZ3NafN_o2OA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
